@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "skip video",
+  "version": "1.0",
+  "description": "An Extension for skip video",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+      
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://youtube.com/*",
+        "https://*.youtube.com/*"
+      ],
+      "js": ["observer.js"]
+    }
+  ]
+}

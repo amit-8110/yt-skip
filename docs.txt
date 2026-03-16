@@ -1,0 +1,15 @@
+>   currently index.html enabled! to add:
+    active index.html file!
+        "action": {
+            "default_popup": "index.html"
+        },
+
+
+
+
+>   v1: only basic skip ad
+        1. main.js: button-skip option
+        2. observer.js: direct skip with interval checking.
+
+        
+>   v2: advance-
